@@ -1,0 +1,15 @@
+{
+  "name": "mp4decrypt-wasm",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "mp4decrypt.js",
+  "exports": "./mp4decrypt.js",
+  "description": "Bento4 mp4decrypt compiled to WebAssembly: decrypts CENC MP4 when you already have the keys.",
+  "files": [
+    "mp4decrypt.js",
+    "mp4decrypt.wasm",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "GPL-2.0-only"
+}
