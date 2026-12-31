@@ -23,4 +23,4 @@ const decrypted = mp4decrypt.FS.readFile('out.mp4');
 
 ## License
 
-Compiled from [Bento4](https://github.com/axiomatic-systems/Bento4) 1.6.0 by Axiomatic Systems, LLC. Bento4 is dual licensed under the GPL v2 and a commercial license. This build is distributed under the GPL v2. See LICENSE.
+Compiled from [Bento4](https://github.com/axiomatic-systems/Bento4) 1.6.0 by Axiomatic Systems, LLC. Bento4 is dual licensed under the GPL (version 2 or later) and a commercial license. This build is distributed under the GPL, version 2 or later. See LICENSE.
